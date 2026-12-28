@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 270｜Eastern Totem: distils the subject of a photo into one small Eastern seal-like totem in neo-Chinese symbolic design — a clear, simplified outline with abstracted proportions and a little geometry such as circles, squares, frames, radiating structure or seal-carving lines, fine engraved lines, flat colour and light woodblock-print texture on aged or xuan paper with ink variation and hand-carved error, a restrained palette of cinnabar red, antique gold, warm ivory, beige, ink black and celadon green drawn from the photo, the totem small and solemn in extreme white space, and a short inscription-like note set apart in a refined bookish editorial type. No piled-up traditional patterns or souvenir look. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-270 or asks for Chinese seal, Eastern emblem or totem-style minimal mark from a photo.",
-  "short_description": "东方图腾：把照片主体收成一枚东方印章式的小型视觉图腾，朱砂墨色、极端留白",
+  "short_description": "单色圆徽·木刻版画·金石印谱：把照片主体收成一枚东方印章式的小型视觉图腾，朱砂墨色、极端留白",
   "zh-CN": {
-    "name": "东方图腾",
+    "name": "单色圆徽·木刻版画·金石印谱",
+    "old_name": "东方图腾",
+    "open": "粗纸上印着一枚单色木刻圆徽，旁边落一方朱红小印。照片里的风物到这儿，都收成了东方图腾。",
+    "points": [
+      {
+        "title": "碗变成了窑口堂号",
+        "text": "两只斜叠的粗陶碗，原本只是日用餐具。画里在碗外围了道细圆线，底口缺处嵌进朱红篆印。有这圈线和红印，普通碗就成了陶窑的堂号徽记。",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "水珠把圆框戳破了",
+        "text": "带着木刻毛边的墨绿细线，把雨后松针工整地框成圆徽。可针尖挂着的一颗水珠，偏偏卡断圆底探了出来。圆框这么一破，静止的印面就有了往下坠的劲儿。",
+        "sample": "sample-04.png"
+      }
+    ],
+    "trick": "先把主体简化成单色木刻轮廓，收进圆环或圆框里。底子铺粗宣纸，留出刻痕和断墨。最后落一方朱红小印，配几行细字题记。",
+    "trick_prompt": "粗宣纸底，主体提炼为单色木刻符号，收进圆框或飞白圆环，留出刻痕断墨；四周留白，配细字题记与朱红小印。",
+    "when": "适合拍轮廓利落的器物、草木或古建：粗陶碗、松针、竹林、对称的飞檐。",
     "tagline": "把照片主体收成一枚东方印章般的小图腾，小而庄重，四周大片留白。",
     "look": "主体被提炼成一个印章般的小符号：轮廓清晰简化，比例抽象，用少量几何关系组织，比如圆、方、边框、放射结构或篆刻感的线条，但不堆叠传统纹样。画法是细致线刻、平面色块和轻微木版印刷感，纸是古纸或宣纸，看得见纸纤维、墨色变化、刻痕和手工误差。颜色从照片里重新调制，走向朱砂红、古金、暖象牙白、米色、墨黑或青瓷绿，庄重克制。符号很小，居中、偏心或被裁切，大片留白带出仪式感；旁边一行像题记的小字，和符号保持距离。",
     "traits": ["东方印章", "符号化图腾", "朱砂墨色", "极端留白", "艺术档案", "木版刻线"],

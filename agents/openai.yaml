@@ -1,4 +1,4 @@
 interface:
   display_name: "XXD Panel 270"
-  short_description: "东方图腾：把照片主体收成一枚东方印章式的小型视觉图腾，朱砂墨色、极端留白"
+  short_description: "单色圆徽·木刻版画·金石印谱：把照片主体收成一枚东方印章式的小型视觉图腾，朱砂墨色、极端留白"
   default_prompt: "Use $xxd-panel-270 to turn my photo into Eastern Totem artwork."
