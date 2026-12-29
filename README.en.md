@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 270｜Eastern Totem
+# XXD Panel 270｜Monochrome Roundel · Woodcut Print · Seal Album
 
 **Distils the subject of your photo into a small Eastern seal-like totem, small and solemn in wide white space.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+A monochrome woodcut roundel is printed on rough paper, with a small vermilion seal beside it. Here, the scenes in the photos are distilled into distinctly East Asian emblems.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-05.png" alt="A bowl becomes a kiln emblem"><br><strong>A bowl becomes a kiln emblem</strong><br>Two rough pottery bowls are nested at an angle; they began as everyday tableware. In the image, a fine circle surrounds the bowls, with a small vermilion seal set into the gap at the bottom. That ring and red seal turn an ordinary bowl into a pottery kiln emblem.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-04.png" alt="A raindrop breaks through the ring"><br><strong>A raindrop breaks through the ring</strong><br>Fine dark green lines with the ragged edges of a woodcut frame the pine needles after rain in a neat roundel. But one droplet hanging from a needle interrupts the bottom of the circle and peeks out through the gap. That break gives the still composition a sense of a droplet falling.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Simplify the subject into a monochrome woodcut outline and enclose it in a circle or round frame. Use rough xuan paper, leaving the carved marks and broken ink visible. Finish with a small vermilion seal and a few lines of fine lettering.
+
+Copy this line:
+
+> Rough xuan paper, the subject distilled into a monochrome woodcut symbol, enclosed in a round frame or a broken-ink circle; leave carved marks and broken ink visible, leave white space around it, with a few lines of fine lettering and a vermilion seal.
+
+**When to use it:** Use this for objects, plants, or old buildings with crisp outlines: a rough pottery bowl, pine needles, a bamboo grove, or symmetrical upturned eaves.
+
+**Formerly:** Eastern Totem<br>**Keywords:** Eastern seal · Symbolic totem · Cinnabar and ink · Extreme white space · Art archive · Woodblock lines
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 270 prompt.
 
-- **What it looks like:** The subject is refined into a seal-like small symbol: a clear, simplified outline with abstracted proportions, organised by a little geometry such as a circle, a square, a frame, radiating structure or lines with a seal-carving feel, without piling up traditional patterns. It is rendered with fine engraved lines, flat colour and a light woodblock-print texture on aged or xuan paper, with visible fibres, shifts in ink tone, carving marks and hand error. Colours from the photo are remixed towards cinnabar red, antique gold, warm ivory, beige, ink black or celadon green, solemn and restrained. The symbol is small, centred, off-centre or cropped, and the wide white space gives it a ceremonial feel; a small inscription-like line of text sits at a distance from it.
-- **Keywords:** Eastern seal · Symbolic totem · Cinnabar and ink · Extreme white space · Art archive · Woodblock lines
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

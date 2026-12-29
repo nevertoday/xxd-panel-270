@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 270｜Eastern Totem: distils the subject of a photo into one small Eastern seal-like totem in neo-Chinese symbolic design — a clear, simplified outline with abstracted proportions and a little geometry such as circles, squares, frames, radiating structure or seal-carving lines, fine engraved lines, flat colour and light woodblock-print texture on aged or xuan paper with ink variation and hand-carved error, a restrained palette of cinnabar red, antique gold, warm ivory, beige, ink black and celadon green drawn from the photo, the totem small and solemn in extreme white space, and a short inscription-like note set apart in a refined bookish editorial type. No piled-up traditional patterns or souvenir look. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-270 or asks for Chinese seal, Eastern emblem or totem-style minimal mark from a photo.",
+  "skill_description": "XXD Panel 270｜Monochrome Roundel: distils the subject of a photo into one small Eastern seal-like totem in neo-Chinese symbolic design — a clear, simplified outline with abstracted proportions and a little geometry such as circles, squares, frames, radiating structure or seal-carving lines, fine engraved lines, flat colour and light woodblock-print texture on aged or xuan paper with ink variation and hand-carved error, a restrained palette of cinnabar red, antique gold, warm ivory, beige, ink black and celadon green drawn from the photo, the totem small and solemn in extreme white space, and a short inscription-like note set apart in a refined bookish editorial type. No piled-up traditional patterns or souvenir look. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-270 or asks for Chinese seal, Eastern emblem or totem-style minimal mark from a photo.",
   "short_description": "单色圆徽·木刻版画·金石印谱：把照片主体收成一枚东方印章式的小型视觉图腾，朱砂墨色、极端留白",
   "zh-CN": {
     "name": "单色圆徽·木刻版画·金石印谱",
@@ -35,7 +35,24 @@
     ]
   },
   "en": {
-    "name": "Eastern Totem",
+    "name": "Monochrome Roundel · Woodcut Print · Seal Album",
+    "old_name": "Eastern Totem",
+    "open": "A monochrome woodcut roundel is printed on rough paper, with a small vermilion seal beside it. Here, the scenes in the photos are distilled into distinctly East Asian emblems.",
+    "points": [
+      {
+        "title": "A bowl becomes a kiln emblem",
+        "text": "Two rough pottery bowls are nested at an angle; they began as everyday tableware. In the image, a fine circle surrounds the bowls, with a small vermilion seal set into the gap at the bottom. That ring and red seal turn an ordinary bowl into a pottery kiln emblem.",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "A raindrop breaks through the ring",
+        "text": "Fine dark green lines with the ragged edges of a woodcut frame the pine needles after rain in a neat roundel. But one droplet hanging from a needle interrupts the bottom of the circle and peeks out through the gap. That break gives the still composition a sense of a droplet falling.",
+        "sample": "sample-04.png"
+      }
+    ],
+    "trick": "Simplify the subject into a monochrome woodcut outline and enclose it in a circle or round frame. Use rough xuan paper, leaving the carved marks and broken ink visible. Finish with a small vermilion seal and a few lines of fine lettering.",
+    "trick_prompt": "Rough xuan paper, the subject distilled into a monochrome woodcut symbol, enclosed in a round frame or a broken-ink circle; leave carved marks and broken ink visible, leave white space around it, with a few lines of fine lettering and a vermilion seal.",
+    "when": "Use this for objects, plants, or old buildings with crisp outlines: a rough pottery bowl, pine needles, a bamboo grove, or symmetrical upturned eaves.",
     "tagline": "Distils the subject of your photo into a small Eastern seal-like totem, small and solemn in wide white space.",
     "look": "The subject is refined into a seal-like small symbol: a clear, simplified outline with abstracted proportions, organised by a little geometry such as a circle, a square, a frame, radiating structure or lines with a seal-carving feel, without piling up traditional patterns. It is rendered with fine engraved lines, flat colour and a light woodblock-print texture on aged or xuan paper, with visible fibres, shifts in ink tone, carving marks and hand error. Colours from the photo are remixed towards cinnabar red, antique gold, warm ivory, beige, ink black or celadon green, solemn and restrained. The symbol is small, centred, off-centre or cropped, and the wide white space gives it a ceremonial feel; a small inscription-like line of text sits at a distance from it.",
     "traits": ["Eastern seal", "Symbolic totem", "Cinnabar and ink", "Extreme white space", "Art archive", "Woodblock lines"],
@@ -51,10 +68,27 @@
     ]
   },
   "ja": {
-    "name": "東洋のトーテム",
-    "tagline": "写真の主役を、東洋の印章のような小さなトーテムにします。小さく厳かに、まわりは広い余白。",
+    "name": "単色の円紋・木版画・金石印譜",
+    "old_name": "東洋のトーテム",
+    "open": "粗い紙に、単色の木版画で刷った円紋がひとつ。脇には朱色の小さな印が添えられています。写真に写っていた風物が、ここでは東洋の紋章へと姿を変えます。",
+    "points": [
+      {
+        "title": "碗が窯元の堂号を示す紋章に",
+        "text": "傾けて重ねた粗陶の碗が2つ。もとは日々使う食器です。絵では碗のまわりに細い円を描き、円の下の切れ目に朱色の篆刻印を置いています。この円と赤い印があることで、ふつうの碗が陶窯の堂号を示す紋章になりました。",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "しずくが円を突き破る",
+        "text": "木版画のようなかすれを残した濃い緑の細線で、雨上がりの松葉をきちんと円紋に収めています。ところが、松葉の先にかかったしずくが、円の下の線を断ち切って外へ垂れています。円がこうして破れると、静かな印面にも、下へ引かれるような動きが生まれます。",
+        "sample": "sample-04.png"
+      }
+    ],
+    "trick": "まず、主役を単色の木版画の輪郭に簡略化し、円環や円い枠に収めます。粗い画仙紙を下地にして、彫り跡やかすれを残します。最後に朱色の小さな印を添え、細い文字で題記を数行入れます。",
+    "trick_prompt": "粗い画仙紙の下地。主役を単色の木版画の記号にまとめ、円い枠またはかすれのある円環に収める。彫り跡とかすれを残し、まわりに余白を取り、細い文字の題記と朱色の小さな印を添える。",
+    "when": "輪郭のはっきりした器物、草木、古い建築を撮ったときに向いています。粗陶の碗、松葉、竹林、左右対称の反り返った軒などです。",
+    "tagline": "写真の主役を東洋の印章のような小さなトーテムにまとめます。小さく厳かに、まわりには広い余白を取ります。",
     "look": "主役は印章のような小さな記号に練り上げられます。輪郭ははっきりと簡略化され、比率は抽象化され、円、四角、枠、放射状の構造、篆刻のような線といった少しの幾何学で組み立てますが、伝統文様を積み重ねることはしません。描き方は細やかな彫りの線、平らな色面、うっすらとした木版刷りの質感で、紙は古紙や画仙紙。紙の繊維、墨の濃淡、彫り跡、手仕事の誤差が見えます。色は写真から調合し直し、朱、古金、温かなアイボリー、ベージュ、墨の黒、青磁の緑へと向かわせ、厳かで控えめにします。記号は小さく、中央でも、ずらしても、切れてもよく、広い余白が儀式のような空気を生みます。そばには題記のような小さな文字を一行、記号から距離をとって置きます。",
-    "traits": ["東洋の印章", "記号化したトーテム", "朱と墨", "極端な余白", "アートアーカイブ", "木版の線"],
+    "traits": ["東洋の印章", "記号化したトーテム", "朱砂と墨色", "極端な余白", "美術アーカイブ", "木版画の彫り線"],
     "good": [
       "東洋的な趣や厳かさのある主役：古い塔、鶴、石の獅子、梅の枝",
       "印にしやすい力強い輪郭：山、猫の横顔、急須、円窓の門",
@@ -67,10 +101,27 @@
     ]
   },
   "ko": {
-    "name": "동양 토템",
-    "tagline": "사진 속 주인공을 동양 인장 같은 작은 토템으로 걸러 냅니다. 작고 장중하게, 둘레는 넓은 여백.",
+    "name": "단색 원형 휘장 · 목판화 · 금석인보",
+    "old_name": "동양 토템",
+    "open": "거친 종이 위에 단색 목판 원형 휘장이 찍혀 있고, 옆에는 주홍빛 작은 인장이 하나 찍혀 있어요. 사진 속 소재는 여기서 동양의 토템으로 응축돼요.",
+    "points": [
+      {
+        "title": "그릇이 도자기 가마의 당호 휘장으로",
+        "text": "비스듬히 포개진 거친 도자기 그릇 두 개는 원래 평범한 식기예요. 그림에서는 그릇 둘레에 가는 원을 그렸고, 원 아래쪽의 끊긴 자리에는 주홍색 전서 인장을 넣었어요. 이 원과 붉은 인장 덕분에 평범한 그릇이 도자기 가마의 당호 휘장이 돼요.",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "원형 틀을 뚫고 나온 물방울",
+        "text": "목판화처럼 가장자리가 거친 짙은 녹색 선이 비 온 뒤의 솔잎을 단정한 원형 휘장으로 둘러요. 그런데 솔잎 끝에 맺힌 물방울 한 개가 원의 아래쪽을 끊고 바깥으로 삐져나와요. 이렇게 원형 틀이 끊기면 고요한 인장 그림에 물방울이 아래로 떨어지는 듯한 움직임이 생겨요.",
+        "sample": "sample-04.png"
+      }
+    ],
+    "trick": "먼저 주인공을 단색 목판화 윤곽으로 단순화해 원이나 둥근 틀 안에 넣어요. 바탕에는 거친 화선지를 깔고, 칼자국과 먹이 끊긴 자리를 남겨요. 마지막으로 주홍색 작은 인장 하나를 찍고, 가는 글씨로 짧은 글을 곁들여요.",
+    "trick_prompt": "거친 화선지 바탕, 주인공을 단색 목판화 기호로 정리해 둥근 틀이나 비백이 남은 원형 테두리 안에 배치, 칼자국과 먹이 끊긴 자리를 남김, 사방에 여백을 두고 가는 글씨의 짧은 글과 주홍색 작은 인장 추가",
+    "when": "윤곽이 또렷한 기물, 초목, 옛 건축물을 촬영할 때 잘 맞아요. 거친 도자기 그릇, 솔잎, 대나무 숲, 대칭적인 처마 끝 같은 소재예요.",
+    "tagline": "사진 속 주인공을 동양 인장 같은 작은 토템으로 응축해, 작고 엄숙한 모습으로 담아요. 사방에는 넓은 여백을 둬요.",
     "look": "주인공은 인장 같은 작은 기호로 다듬어집니다. 윤곽은 분명하게 단순화하고 비례는 추상화하며, 원, 사각, 테두리, 방사 구조, 전각 같은 선 등 약간의 기하로 짜되 전통 문양을 쌓아 올리지는 않습니다. 섬세한 새김 선, 납작한 색면, 옅은 목판 인쇄 질감으로 그리고, 종이는 옛 종이나 화선지로 섬유, 먹색의 변화, 새긴 자국, 손작업의 오차가 보입니다. 색은 사진에서 다시 조합해 주홍, 고금색, 따뜻한 아이보리, 베이지, 먹빛 검정, 청자 초록 쪽으로 이끌어 장중하고 절제되게 합니다. 기호는 작고, 가운데에 두거나 비켜 두거나 잘려도 되며, 넓은 여백이 의식 같은 분위기를 만듭니다. 옆에는 제발 같은 작은 글씨 한 줄을 기호와 거리를 두고 놓습니다.",
-    "traits": ["동양 인장", "기호화된 토템", "주홍과 먹", "극단적 여백", "예술 기록", "목판 선"],
+    "traits": ["동양 인장", "기호화된 토템", "주홍과 먹색", "극단적인 여백", "예술 아카이브", "목판화의 칼자국"],
     "good": [
       "동양적 기품이나 장중함이 있는 주인공: 오래된 탑, 학, 돌사자, 매화 가지",
       "인장으로 만들기 좋은 힘 있는 윤곽: 산, 고양이 옆모습, 찻주전자, 둥근 문",
@@ -83,10 +134,27 @@
     ]
   },
   "ar": {
-    "name": "الطوطم الشرقي",
-    "tagline": "يستخلص من عنصر صورتك طوطماً صغيراً كالختم الشرقي، صغيراً مهيباً وسط فراغ أبيض واسع.",
+    "name": "شارة دائرية بلون واحد · حفر على الخشب · ألبوم أختام",
+    "old_name": "الطوطم الشرقي",
+    "open": "تظهر على ورق خشن شارة دائرية أحادية اللون مطبوعة بالحفر على الخشب، وبجانبها ختم صغير أحمر زنجفري. تُختزل معالم الصورة الأصلية هنا إلى طوطم شرقي.",
+    "points": [
+      {
+        "title": "الوعاء صار شارة تحمل اسم دار الفخار",
+        "text": "وعاءان خشنان من الفخار، مائلان ومتداخلان؛ لم يكونا سوى قطعتين من أواني المائدة اليومية. في الرسم، يحيط خط دائري رفيع بالوعاءين، ويظهر ختم أحمر زنجفري عند موضع انقطاع الحلقة، ملاصقاً لأسفل الوعاء. وبفضل الخط والختم الأحمر، صار الوعاء العادي شارةً تحمل اسمَ دار الفخار.",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "قطرة الماء تكسر الإطار الدائري",
+        "text": "خط أخضر داكن رفيع، بملمس خشن يوحي بالحفر على الخشب، يحيط بإبر الصنوبر بعد المطر في شارة دائرية مرتبة. لكن قطرة معلقة بطرف إحدى الإبر تقطع أسفل الحلقة وتبرز منها. وحين تنقطع الحلقة، تكتسب الشارة الساكنة إيحاءً بالحركة والسقوط.",
+        "sample": "sample-04.png"
+      }
+    ],
+    "trick": "بسّط العنصر الأساسي إلى محيط أحادي اللون مطبوع بالحفر على الخشب، وضعه داخل حلقة أو إطار دائري. استخدم ورق شوان خشناً للخلفية، واترك آثار الحفر وانقطاع الحبر ظاهرة. أخيراً، أضف ختماً صغيراً أحمر زنجفري وبضعة أسطر رفيعة من الكتابة.",
+    "trick_prompt": "خلفية من ورق شوان خشن، اختزال العنصر الأساسي إلى رمز أحادي اللون مطبوع بالحفر على الخشب، داخل إطار دائري أو حلقة دائرية بحبر متقطع، مع إبقاء آثار الحفر وانقطاع الحبر ظاهرة؛ اترك هوامش فارغة حوله، وأضف كتابة رفيعة وختماً صغيراً أحمر زنجفري.",
+    "when": "يناسب تصوير أوانٍ أو نباتات أو مبانٍ قديمة ذات حدود واضحة: وعاء فخاري خشن، وإبر صنوبر، وغابة خيزران، وأفاريز أسقف متناظرة.",
+    "tagline": "يحوّل موضوع الصورة إلى طوطم صغير يشبه ختماً شرقياً، مهيباً وسط مساحة واسعة من البياض.",
     "look": "يُصفّى العنصر إلى رمز صغير كالختم: خط خارجي واضح مبسّط ونِسب مجرّدة، تنظّمه هندسة قليلة كدائرة أو مربع أو إطار أو بنية إشعاعية أو خطوط فيها روح نقش الأختام، دون تكديس الزخارف التقليدية. يُنفَّذ بخطوط محفورة دقيقة ومساحات لونية مسطّحة وملمس خفيف لطباعة القوالب الخشبية، على ورق قديم أو ورق الأرز الصيني، فتظهر الألياف وتدرجات الحبر وآثار الحفر وأخطاء اليد. يُعاد مزج ألوان الصورة نحو الأحمر الزنجفري والذهبي العتيق والعاجي الدافئ والبيج والأسود الحبري والأخضر الخزفي، بوقار وتحفّظ. الرمز صغير، في الوسط أو بعيداً عنه أو مقتطعاً، ويمنحه الفراغ الأبيض الواسع إحساساً طقسياً؛ ويُكتب سطر صغير كالإهداء على مسافة منه.",
-    "traits": ["ختم شرقي", "طوطم رمزي", "زنجفر وحبر", "فراغ أبيض شديد", "أرشيف فني", "خطوط القوالب الخشبية"],
+    "traits": ["ختم شرقي", "طوطم رمزي", "أحمر زنجفري وحبر", "مساحة بيضاء شاسعة", "أرشيف فني", "خطوط الحفر على الخشب"],
     "good": [
       "عناصر ذات طابع شرقي أو مهيب: باغودا قديمة، كركي، أسد حجري، غصن برقوق مزهر",
       "حدود قوية تليق بالختم: جبل، قطة من الجانب، إبريق شاي، بوابة القمر",
